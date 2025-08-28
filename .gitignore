@@ -1,0 +1,5 @@
+# Ignorar archivos compilados
+*.exe
+
+# Ignorar configuración de Visual Studio
+.vs/
